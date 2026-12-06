@@ -2,7 +2,7 @@
 
 # Mika 🖤 & Brabus 🌴
 
-**Deux bots Discord IA en français, faits par [MrMisteur](https://github.com/MrMisteur).**
+**Deux bots Discord en français et en anglais, faits par [MrMisteur](https://github.com/MrMisteur).**
 
 *Mika gère ton serveur. Brabus l'anime.*
 
@@ -24,7 +24,7 @@
   - [Le site de Mika](#le-site-de-mika)
 - [🌴 Brabus](#-brabus)
   - [Ses fonctions](#ses-fonctions-1)
-  - [Les 24 jeux](#les-24-jeux)
+  - [Les jeux](#les-jeux)
   - [Tour de l'Île](#tour-de-lîle)
   - [Commandes principales de Brabus](#commandes-principales-de-brabus)
   - [Le site de Brabus](#le-site-de-brabus)
@@ -41,16 +41,16 @@
 
 | | 🖤 **Mika** | 🌴 **Brabus** |
 | --- | --- | --- |
-| **Personnalité** | E-girl dominatrice, « entre potes » | Tonton antillais grande gueule et attachant |
+| **Personnalité** | E-girl taquine, « entre potes » | Tonton antillais grande gueule et attachant |
 | **Rôle principal** | Gérer et faire vivre le serveur | Faire rire et faire jouer |
-| **Points forts** | Économie complète, niveaux et prestige, saisons, tickets, giveaways, modération | 24 jeux, jeux dans le navigateur, tournois, clashs, musique shatta |
-| **IA** | Discussion, roasts, Kahoot générés, création de serveur | Discussion, clashs, résumés, traductions, jugement de photos |
-| **Modération** | ✅ Complète | ❌ Aucune (il laisse ça à Mika) |
-| **Économie et niveaux** | ✅ Pièces, banque, boutique, XP, prestige | ❌ Juste des compteurs de victoires |
+| **Points forts** | Économie, niveaux et prestige, échanges entre joueurs, tickets, giveaways, modération | Une trentaine de jeux, jeux dans le navigateur, tournois, records, mot du jour, course de yoles |
+| **IA** | Discussion, roasts, Kahoot générés, création de serveur | Discussion avec l'accent, clashs, résumés, traductions, jugement de photos |
+| **Modération** | ✅ Complète | Juste l'essentiel : règlement, salons interdits, logs |
+| **Économie et niveaux** | ✅ Pièces, banque, boutique, XP, prestige | ❌ Seulement des victoires, des succès et des records |
 | **Site et tableau de bord** | ✅ Connexion Discord | ✅ Connexion Discord |
 | **Langues** | Français et anglais | Français et anglais |
 
-Les deux bots se complètent : ils ne font pas la même chose, ils ne se marchent pas dessus et ils partagent le même serveur de support.
+Les deux bots se complètent : ils ne font pas la même chose, ils se reconnaissent (**/brabus** chez Mika, **/mika** chez Brabus) et ils partagent le même serveur de support.
 
 ---
 
@@ -58,7 +58,7 @@ Les deux bots se complètent : ils ne font pas la même chose, ils ne se marchen
 
 1. **Ouvre le site** du bot que tu veux ([Mika] ou [Brabus]) et clique sur **Ajouter**.
 2. **Choisis ton serveur** et valide les permissions demandées.
-3. **Mika** poste un assistant de départ : tu choisis la **langue** et le **fuseau horaire** du serveur. Le tutoriel **/tuto** t'explique le reste en 8 étapes.
+3. **Mika** poste un assistant de départ : tu choisis la **langue** et le **fuseau horaire** du serveur. Le tutoriel **/tuto** t'explique le reste.
 4. **Brabus** dit bonjour à son arrivée. Tape **/jeux** pour voir tout ce qu'il propose.
 5. **Connecte-toi sur le site** avec ton compte Discord pour tout régler depuis ton navigateur.
 6. Une question ? **/aide** sur Discord, ou le [serveur de support].
@@ -77,19 +77,17 @@ Mika est un bot tout-en-un : elle discute, modère, gère l'économie et les niv
 
 #### 💬 Discussion IA
 - Répond quand on la mentionne, qu'on répond à ses messages ou qu'on écrit son prénom.
-- Garde la mémoire de chaque salon.
-- Rebonds spontanés et réactions emoji au hasard.
-- Passe en mode « protectrice » si quelqu'un semble aller mal.
-- **5 personnalités** au choix, par serveur ou par salon : dominatrice, mommy, douce, sarcastique ou neutre.
+- Garde la mémoire de chaque salon (**/reset** pour l'effacer).
+- Rebonds spontanés et réactions emoji, chaque comportement s'active ou se coupe un par un.
+- **4 personnalités** au choix, par serveur ou par salon : dominatrice, douce, sarcastique ou neutre.
 - Recherche sur le web, météo, dilemmes, défi du jour.
-- Sur un serveur réglé en anglais, tous ses messages sont traduits automatiquement.
 
 #### 💋 Social
-- Mariages (jusqu'à 3 personnes).
-- Roasts, blagues coquines (jamais explicites), 8ball.
-- Actions : bisou, câlin, headpat, gifle, bonk, cadeau.
+- Mariages, gestes entre membres (bisou, câlin, headpat…), roasts, blagues tout public, boule magique.
 - Anniversaires avec cadeau et rôle du jour.
-- Suggestions avec vote, suivi et statistiques.
+- **Clans** avec banque commune et défi de la semaine.
+- **Parrainage** : invite tes amis et sois récompensé quand ils restent.
+- Question du jour, salon de comptage, remerciements, rappels, AFK.
 
 #### 🎮 Jeux
 - Pierre-feuille-ciseaux, contre Mika ou en duel, avec mise.
@@ -97,23 +95,21 @@ Mika est un bot tout-en-un : elle discute, modère, gère l'économie et les niv
 - **Kahoot** : quiz en direct à plusieurs, faits à la main ou générés par l'IA.
 - Blackjack (doubler, assurance) et poker Texas Hold'em, seul ou à plusieurs.
 - Machine à sous avec jackpot partagé, roulette, courses de chevaux avec paris.
-- Classements et statistiques de chaque joueur.
+- Statistiques et classement des jeux.
 
 #### 🪙 Économie
-- Bonus quotidien avec série et jackpot de la semaine.
-- **4 métiers** (Serveur, Développeur, Streamer, Banquier) et 5 grades chacun, de Stagiaire à Légende.
-- Travail, crime et braquages entre joueurs.
+- Bonus quotidien avec série.
+- Métiers avec grades, travail, crime, braquages entre joueurs et **casse en équipe**.
 - Banque à intérêts, à l'abri des braqueurs.
-- Boutique : rôles, boosts d'XP, titres, couleurs et fonds de carte, coffres mystère, boucliers.
-- Boutique tournante, marché entre joueurs, loterie de la semaine.
-- Impôt sur la fortune (optionnel) qui alimente une cagnotte redistribuée.
-- Quêtes du jour et de la semaine, succès et badges.
+- Boutique : rôles, boosts d'XP, coffres mystère et boucliers.
+- **/trade** : échange un objet contre des pièces avec un autre joueur. Les deux confirment, et l'échange se fait d'un coup ou pas du tout.
+- Loterie de la semaine, quêtes, succès et badges.
+- Les **titres, couleurs et fonds de carte** ne s'achètent pas : ils se gagnent avec les succès et les événements, et se rangent en séries dans **/album**.
 
 #### 🛡️ Jeu responsable
 - Rappel doux puis pause conseillée après une série de pertes.
 - Chacun peut se fixer une pause ou une limite de pertes.
 - Plafonds de gains par jour.
-- Mises mises de côté et rendues si le bot s'arrête.
 - Détection des abus (gains anormaux, dons répétés, faux comptes).
 
 #### 📈 Niveaux
@@ -122,33 +118,29 @@ Mika est un bot tout-en-un : elle discute, modère, gère l'économie et les niv
 - Prestige : une étoile, un titre exclusif et un bonus d'XP définitif.
 - Rôles et récompenses offerts à certains niveaux.
 - Cartes de niveau et de profil en image, personnalisées avec tes cosmétiques.
-- Classement de la semaine posté chaque lundi.
 
-#### 🏆 Saisons et événements
-- Saisons de classement (30 jours par défaut) avec récompenses pour le podium et rôle du champion.
-- Missions collectives du serveur, avec paliers.
-- Événements planifiés : week-end XP boostée, soirée casino, semaine du braquage.
+#### 🎉 Événements
+- Événements planifiés et calendrier du serveur (événements, giveaways, loterie, anniversaires).
 - Événements surprises : pluie de pièces, coffre, calcul éclair, happy hour d'XP.
 - **Boss communautaire** : tout le serveur attaque ensemble.
 
 #### 🔨 Modération
 - Panneau de sanctions : avertir, mute, expulser, bannir, nettoyer.
-- Casier des membres avec **sanctions progressives** (points → mute → expulsion → ban).
-- Auto-modération, mots interdits et anti-raid.
-- Règles à accepter par bouton pour les nouveaux membres.
+- Casier des membres avec **sanctions progressives**.
+- Auto-modération, mots interdits, anti-raid et **modération douce** (un rappel gentil avant de sanctionner).
+- Règlement à accepter par bouton pour les nouveaux membres.
 - Logs triés par type, avec recherche dans l'archive.
 - Purge, mode silence, salons interdits au bot.
 
 #### 🧰 Gestion du serveur
-- **Tickets** d'assistance avec panneau, types, priorités et transcripts.
-- **Giveaways** : conditions, lots automatiques, programmation, récurrence, archives.
-- **Accueil** personnalisé (écrit à la main ou par l'IA), carte de bienvenue, rôle automatique.
+- **Tickets** d'assistance avec panneau (ta propre bannière), types, priorités, transcripts et ton message d'accueil.
+- **Giveaways** avec image : conditions, lots automatiques, programmation, récurrence, archives.
+- **Accueil** : plusieurs messages de bienvenue variés (ou tes propres textes), carte de bienvenue, rôle automatique et bouton « Souhaiter la bienvenue » dans le salon de ton choix.
 - **Sondages** à boutons, anonymes ou publics, avec export des résultats.
 - Panneaux de rôles, annonces, commandes personnalisées.
 - **Vocaux temporaires** : chacun crée son propre salon vocal, supprimé quand il est vide.
 - Création et gestion des salons, des rôles et des emojis.
-- **Création de serveur par IA** : rôles, salons et permissions générés avec un aperçu modifiable.
-- Statut et journal des nouveautés publiés sur le serveur de support.
+- **Création de serveur par IA** : rôles, salons et permissions générés, avec un aperçu modifiable.
 
 ### L'économie en chiffres
 
@@ -157,12 +149,12 @@ Mika est un bot tout-en-un : elle discute, modère, gère l'économie et les niv
 | | |
 | --- | --- |
 | 🪙 Solde de départ | 1 000 pièces |
-| 🎁 Bonus quotidien | 200 pièces, +10 % par jour de série (jusqu'à 10 jours) |
+| 🎁 Bonus quotidien | 150 pièces, +8 % par jour de série (jusqu'à 10 jours) |
 | 💼 Travail | Toutes les 60 minutes, selon ton métier et ton grade |
 | 🕶️ Crime | Toutes les 120 minutes : gros gain ou grosse amende |
-| 🥷 Braquage | 45 % de chances de réussite, amende si tu rates |
-| 🏪 Marché | Taxe de 10 % sur les ventes |
-| 💸 Dons | Taxe de 5 % |
+| 🥷 Braquage | Gros butin si ça passe, amende si tu rates |
+| 🤝 Échanges | **/trade**, confirmés par les deux joueurs |
+| 💸 Dons | Taxe de 8 % |
 | 🎟️ Loterie | Tirage chaque dimanche à 20 h |
 
 ### Les niveaux en chiffres
@@ -170,45 +162,38 @@ Mika est un bot tout-en-un : elle discute, modère, gère l'économie et les niv
 | Source | Gain |
 | --- | --- |
 | 💬 Message | Environ 20 XP (1 message compté par minute) |
-| 🎙️ Vocal | 10 XP et 5 pièces par minute |
+| 🎙️ Vocal | 10 XP et 2 pièces par minute |
 | 🎮 Partie | 40 XP la victoire, 20 l'égalité, 10 la défaite |
 | 🎁 Bonus quotidien | 50 XP |
 | 💼 Travail | 30 XP |
 
-| Niveau | XP total |
-| --- | --- |
-| 1 | 100 |
-| 5 | 1 150 |
-| 10 | 4 675 |
-| 20 | 23 850 |
-
-**Prestige** à partir du niveau 50 : +5 % d'XP définitif par étoile, jusqu'à 10 étoiles, puis grand prestige.
+**Prestige** à partir du niveau 50 : +5 % d'XP définitif par étoile, jusqu'à 10 étoiles.
 
 ### Commandes principales de Mika
 
 | Thème | Commandes |
 | --- | --- |
-| 💬 IA | **/ask**, **/recherche**, **/roast**, **/blague**, **/8ball**, **/choisir**, **/meteo** |
-| 💋 Social | **/action**, **/mariage**, **/anniversaire**, **/suggestion** |
-| 🎮 Jeux | **/jeux**, **/pfc**, **/quiz**, **/kahoot**, **/blackjack**, **/poker**, **/slots**, **/roulette**, **/course** |
-| 🪙 Économie | **/solde**, **/daily**, **/travail**, **/crime**, **/braquer**, **/banque**, **/metier**, **/boutique**, **/marche**, **/loterie** |
-| 📈 Niveaux | **/profil**, **/carte niveau**, **/saison**, **/communaute** |
-| 🔨 Modération | **/punition**, **/purge**, **/silence**, **/logrecherche** |
-| 🧰 Gestion | **/config**, **/ticket**, **/giveaway**, **/sondage**, **/annonce**, **/commande**, **/creeserveur** |
-| ❓ Aide | **/aide**, **/tuto**, **/support**, **/bot** |
+| 💬 IA | **/ask**, **/recherche**, **/roast**, **/blague**, **/boule8**, **/choisir**, **/meteo**, **/defi** |
+| 💋 Social | **/action**, **/mariage**, **/anniversaire**, **/clan**, **/merci**, **/question**, **/compteur**, **/rappel** |
+| 🎮 Jeux | **/jeux**, **/pfc**, **/quiz**, **/kahoot**, **/blackjack**, **/poker**, **/slots**, **/roulette**, **/course**, **/stat** |
+| 🪙 Économie | **/solde**, **/daily**, **/travail**, **/crime**, **/braquer**, **/casse**, **/banque**, **/metier**, **/boutique**, **/trade**, **/inventaire**, **/loterie** |
+| 📈 Niveaux | **/profil**, **/album**, **/evenements**, **/communaute** |
+| 🔨 Modération | **/punition**, **/purge**, **/silence**, **/regles** |
+| 🧰 Gestion | **/config**, **/ticket**, **/sondage**, **/annonce**, **/commande**, **/creeserveur** |
+| ❓ Aide | **/aide**, **/tuto**, **/support**, **/brabus** |
 
 ### Le site de Mika
 
-Connexion avec ton compte Discord, puis tous les réglages du serveur depuis le navigateur :
+Commandes, guide, FAQ, nouveautés, conditions d'utilisation et confidentialité. Après connexion avec ton compte Discord, le tableau de bord règle tout le serveur depuis le navigateur :
 
-- **Serveur** : fonctionnalités, salons, personnalité et quota d'IA, logs, accès par rôle.
+- **Serveur** : fonctionnalités, personnalité et comportements de Mika, salons, logs, accès par rôle.
 - **Économie** : économie, niveaux, boutique.
-- **Accueil** : bienvenue, auto-rôle, panneaux de rôles, règles.
-- **Modération** : auto-modération, sanctions, journal.
-- **Communauté** : tickets, giveaways, sondages, suggestions, mariages, anniversaires, saisons.
+- **Accueil** : bienvenue, auto-rôle, panneaux de rôles, règlement.
+- **Modération** : auto-modération, sanctions, salons interdits, journal.
+- **Communauté** : tickets, giveaways, sondages, mariages, anniversaires, événements.
 - **Suivi** : graphiques d'activité et exports.
 
-Chaque changement fait sur le site est vérifié par le bot et noté dans les logs du serveur.
+Les salons et les rôles se choisissent partout de la même façon : une liste simple, et des étiquettes à retirer d'un clic. Chaque changement fait sur le site est vérifié par le bot et noté dans les logs du serveur.
 
 ➡️ **[Ajouter Mika / voir le site]**
 
@@ -218,40 +203,44 @@ Chaque changement fait sur le site est vérifié par le bot et noté dans les lo
 
 > *Range ta case, ti moun.*
 
-Brabus, c'est le **Tonton** aux couleurs de la Guadeloupe et de la Martinique : crâne rasé, barbe noire, lunettes cerclées d'or et chaîne en or. Il chambre, il juge, il anime des parties et il met du shatta.
+Brabus, c'est le **Tonton** aux couleurs de la Guadeloupe et de la Martinique : crâne rasé, barbe noire, lunettes cerclées d'or et chaîne en or. Il chambre, il juge, il anime des parties et il met du shatta. Pas d'argent ni de niveaux chez lui : seulement des victoires.
 
 ### Ses fonctions
 
 #### 💬 Discussion IA
-- Répond quand on le mentionne, qu'on lui répond, qu'on écrit « Brabus » ou en message privé.
-- Réponse affichée en direct pendant qu'il l'écrit.
+- Répond quand on le mentionne, qu'on lui répond ou qu'on écrit « Brabus », avec son accent.
 - Regarde les images envoyées et garde la mémoire de chaque salon.
-- Résume les derniers messages d'un salon, traduit un texte avec son accent, donne des conseils de vie bourrus.
+- Résume les derniers messages d'un salon, traduit un texte, donne des conseils de vie bourrus.
 - Juge ta photo : chambre, bureau, plat…
-- Personnalité réglable par serveur : style, dialecte (Guadeloupe ou Martinique), intensité des piques.
+- Personnalité réglable par serveur : style, créole, intensité des piques, fréquence de ses petits mots.
 
 #### 🌤️ Toujours vivant
-- Répond aux « Bonjour » et pose des réactions emoji.
-- Petit mot sur un « gg », un « joyeux anniversaire » ou une grosse série de victoires.
-- **Humeurs du Tonton** : fatigué le lundi, en fête le vendredi, carnaval de l'Épiphanie au mercredi des Cendres, Noël en décembre, fier et recueilli pour les commémorations de l'abolition.
+- Comportements à activer ou couper un par un : réactions emoji, petits mots spontanés, réponses aux « coucou / ça va ? », réponse à son prénom, stickers du tonton, réponses aux questions sur ses fonctions.
+- **Humeurs du Tonton** : fatigué le lundi, en fête le vendredi, carnaval en saison, Noël en décembre, fier et recueilli pour les commémorations de l'abolition.
 
 #### 🎭 Pour rire
 - **Clash** de punchlines jugé par le public puis par Brabus, avec classement des clasheurs.
-- **Coup de ceinture** 100 % théâtral : la cible esquive, un témoin peut s'interposer, et l'arme monte si on insiste (ceinture → tong → balai → cuillère en bois de Mamie).
-- **Adoption** et **arbre de famille** : parents, fratrie, cousins, enfants…
+- **Coup de ceinture** 100 % théâtral : la cible esquive, un témoin peut s'interposer, et l'arme monte si on insiste.
+- **Adoption** et **arbre de famille**.
 - **Profil du Tonton** : tes victoires, ton rang dans chaque jeu, tes clashs et ta famille.
+
+#### 🏆 Gloire et records
+- Victoires comptées **par serveur et par jeu**, podiums 🥇🥈🥉.
+- **Ligue du mois** : les victoires repartent de zéro chaque mois.
+- **Records** du serveur et **fiche de joueur** (jeu préféré, bête noire, meilleure journée).
+- **Succès** du bronze à la légende, et un **titre** à afficher sur son profil.
 
 #### 🎉 Animation
 - **Jeu du jour** : chaque jour à l'heure choisie, Brabus propose un jeu à lancer en un clic.
-- **Soirées jeux programmées** : événement Discord, rappel 10 minutes avant et lancement automatique.
+- **Mot du jour** : un mot de 5 lettres, 6 essais, et une série de jours réussis.
+- **Soirées jeux programmées** : événement Discord, rappel et lancement automatique.
 - **Tournois** à élimination directe (de 3 à 16 joueurs) et bouton « Revanche » après chaque duel.
-- **Duels contre le Tonton** : morpion, puissance 4 et pierre-feuille-ciseaux.
 
 #### 🎶 Musique et calme
 - **Shatta** trouvé en direct.
 - Mode silence et salons où Brabus se tait complètement.
 
-### Les 24 jeux
+### Les jeux
 
 | Jeu | Joueurs | Le principe |
 | --- | --- | --- |
@@ -259,28 +248,36 @@ Brabus, c'est le **Tonton** aux couleurs de la Guadeloupe et de la Martinique : 
 | 🎨 Dessine et devine | 2 à 12 | Un joueur dessine, les autres devinent, dans le navigateur |
 | 🧟 Cadavre exquis | 3 à 12 | Chacun dessine un bout du monstre en secret, Brabus le baptise |
 | 📝 Petit bac en direct | 2 à 12 | Grille secrète, chrono, « STOP ! » et correction par vote |
-| 🔔 Quiz buzzer | 2 à 12 | Le plus rapide à buzzer répond, au millième de seconde |
-| 🗣️ Qui l'a dit ? | 3 à 10 | Réponses secrètes à une question absurde, puis on devine qui a écrit quoi |
-| 🏆 Tournoi | 3 à 16 | Élimination directe : morpion, puissance 4 ou pierre-feuille-ciseaux |
+| 🔔 Quiz buzzer | 2 à 12 | Le plus rapide à buzzer répond |
+| 🕶️ Agents secrets | 4 à 10 | Deux équipes, un chef donne des indices d'un mot sur une grille, dans le navigateur |
+| 🚣 Course de yoles | tous | Course en direct : tout le salon rame en cliquant |
+| 🔤 Mot du jour | tous | Un mot de 5 lettres par jour, 6 essais |
+| 🗺️ Chasse au trésor | tous | Remonte la piste des indices cachés dans le serveur |
 | 🕵️ Ki-moun | tous | Devine le personnage grâce aux indices |
 | 😀 Devine-emoji | tous | Le film, la série ou le dessin animé caché derrière les emojis |
 | 🔢 Plus-ou-moins | tous | Brabus pense à un nombre, il répond ⬆️ ou ⬇️ |
 | ⚡ Réflexe | tous | Clique dès que le bouton passe au vert… attention aux faux signaux |
-| 🤔 Tu préfères | tous | Dilemmes absurdes, tout le monde vote |
-| ❌ Morpion | 2 | Contre un membre ou contre Brabus |
-| 🔴 Puissance 4 | 2 | Contre un membre ou contre Brabus |
-| ✊ Pierre-feuille-ciseaux | 2 | En manches, choix secrets |
-| 🎭 Imposteur | 3 à 8 | Un joueur a un mot différent : trouvez-le |
-| 🌀 Sondage-chaos | tous | Sondage absurde entre membres |
-| 📖 Histoire absurde | 2 à 10 | Chacun écrit en secret, Brabus assemble l'histoire |
-| 🔪 Mafia | 4 à 12 | Rôles secrets, débat le jour, pouvoirs la nuit |
-| 💣 Bomb-textuel | 2 à 10 | Trouve un mot avec la syllabe avant que la bombe explose |
-| 🔤 Petit bac | 2 à 10 | Une lettre, des catégories, le plus rapide crie « Petit Bac ! » |
 | 🤥 Pendu-menteur | tous | Questions oui ou non sur un personnage… mais Brabus ment une fois |
 | 🔍 Chasse-au-mot | tous | Brabus décrit un objet de façon absurde, le premier qui trouve gagne |
+| 🤔 Tu préfères | tous | Dilemmes absurdes, tout le monde vote |
+| 🌀 Sondage-chaos | tous | Sondage absurde entre membres |
+| 🔪 Mafia | 4 à 12 | Rôles secrets, débat le jour, pouvoirs la nuit |
+| 🎭 Imposteur | 3 à 8 | Un joueur a un mot différent : trouvez-le |
+| 🧺 Marché créole | 3 à 6 | Recette secrète, enchères secrètes et troc |
+| 🔓 L'évasion du tonton | 2 à 8 | En équipe, énigmes et cadenas contre la montre |
+| 💣 Bombe et Bomb-textuel | 2 à 10 | La bombe passe de main en main : trouve un mot avant qu'elle explose |
+| 🔤 Petit bac | 2 à 10 | Une lettre, des catégories, le plus rapide crie « Petit Bac ! » |
+| 🗣️ Qui l'a dit ? | 3 à 10 | Réponses secrètes à une question absurde, puis on devine qui a écrit quoi |
+| ❓ Devine qui a répondu | 3 à 10 | Chacun pose ses questions, le groupe répond, on devine les auteurs |
+| 📖 Histoire absurde | 2 à 10 | Chacun écrit en secret, Brabus assemble l'histoire |
+| ❌ Morpion | 2 | Contre un membre ou contre Brabus |
+| 🔴 Puissance 4 | 2 | Contre un membre ou contre Brabus |
+| 🌰 Awalé | 2 | Le jeu de graines, contre un membre ou contre Brabus |
+| ✊ Pierre-feuille-ciseaux | 2 | En manches, choix secrets |
 | 🥊 Clash | 2 | Punchlines jugées par le public puis par Brabus |
+| 🏆 Tournoi | 3 à 16 | Élimination directe : morpion, puissance 4 ou pierre-feuille-ciseaux |
 
-Chaque victoire est comptée **par serveur et par jeu**. Pas d'argent ni de niveaux chez Brabus : juste la gloire, des podiums 🥇🥈🥉 et des titres comme « Champion · Mafia ». Un **classement mondial** sur le site réunit les meilleurs joueurs et serveurs (seulement ceux qui ont rendu leur classement public).
+Pour les jeux du navigateur, on lance sur Discord, chaque joueur reçoit son lien personnel et la partie se joue sur le site. Un **classement mondial** sur le site réunit les meilleurs joueurs et serveurs (seulement ceux qui ont rendu leur classement public).
 
 ### Tour de l'Île
 
@@ -298,31 +295,32 @@ Un **jeu de plateau original** joué dans le navigateur, de 1 à 6 joueurs. On l
 | 🌴 La Guyane | 32 | Maroni, Kourou, pirogues et navette spatiale |
 | ⭐ Plateau du serveur | 24 à 40 | Construit par les admins sur le site |
 
-**Les règles en plus**, à activer ou non : enchères, échanges, hypothèques, atouts (Pêcheur, Marchande, Bâtisseur, Avocat, Voyageur, Débrouillard), événements de l'île (Carnaval, saison des pluies, sargasses, grosse houle…), carte Ti-punch, cagnotte du hamac, parties en équipes 2 contre 2 et adversaires joués par Brabus.
+**Les règles en plus**, à activer ou non : enchères, échanges, hypothèques, atouts, événements de l'île, parties en équipes 2 contre 2 et adversaires joués par Brabus.
 
-**L'ambiance** : dés qui roulent, pions qui sautillent, confettis, sons de steel drum, réactions emoji en direct et mode spectateur. Les parties reprennent toutes seules après un redémarrage.
+**L'ambiance** : dés qui roulent, pions qui sautillent, confettis, sons de steel drum, réactions emoji en direct et mode spectateur. Les parties en cours reprennent après une coupure.
 
 ### Commandes principales de Brabus
 
 | Thème | Commandes |
 | --- | --- |
 | 💬 IA | **/ask**, **/resume**, **/traduis**, **/conseil**, **/roast_image** |
-| 🎭 Pour rire | **/clash**, **/clash-classement**, **/coup_de_ceinture**, **/adoption**, **/famille**, **/profil-tonton** |
-| 🎲 Jeux | **/jeux**, **/tour-ile**, **/dessin**, **/cadavre-exquis**, **/petit-bac-live**, **/quiz-buzzer**, **/tournoi**, **/mafia**, **/imposteur**… |
-| 🏆 Classements | **/classement**, **/regarder**, **/mes-liens** |
-| 🎉 Animation | **/jeu-du-jour**, **/soiree**, **/humeur** |
+| 🎭 Pour rire | **/clash**, **/clash-classement**, **/coup_de_ceinture**, **/adoption**, **/famille**, **/profil-tonton**, **/humeur** |
+| 🎲 Jeux | **/jeux**, **/regle**, **/tour-ile**, **/dessin**, **/cadavre-exquis**, **/petit-bac-live**, **/quiz-buzzer**, **/agents-secrets**, **/mafia**, **/evasion**, **/tournoi**… |
+| 🏆 Classements | **/classement**, **/ligue**, **/records**, **/stats-joueur**, **/succes**, **/titre** |
+| 🎉 Animation | **/jeu-du-jour**, **/mot-du-jour**, **/course-yoles**, **/soiree** |
+| 🌐 Navigateur | **/mes-liens**, **/regarder** |
 | 🎶 Musique | **/shatta** |
-| 🔇 Calme | **/silence**, **/salons**, **/reset** |
-| 🛠️ Admin | **/style**, **/envoyer**, **/stats**, **/aideadmin** |
-| ❓ Aide | **/aide**, **/regle**, **/lien**, **/ping** |
+| 🛠️ Staff | **/config**, **/envoyer**, **/silence**, **/logrecherche** |
+| ❓ Aide | **/aide**, **/guide**, **/tuto**, **/profil**, **/lien**, **/support**, **/mika** |
 
 ### Le site de Brabus
 
 - **Accueil** avec chiffres en direct et bouton **Ajouter Brabus**.
-- **Commandes** avec recherche, **documentation** de tous les jeux, **FAQ**.
-- **Statut** : bot, site et jeux en ligne, latence, temps en ligne.
-- **Tableau de bord** de ton serveur : jeux activés, règles de Tour de l'Île, plateau perso, personnalité, langue, jeu du jour, soirées jeux, salons interdits, parties en cours et classement.
-- **Classement mondial**, **nouveautés** et formulaire **bug / suggestion**.
+- **Commandes** toujours à jour, **documentation** de tous les jeux, **FAQ**, **nouveautés**.
+- **Classement mondial** et formulaire **bug / suggestion**.
+- **Tableau de bord** de ton serveur : jeux activés, jeux du navigateur et règles de Tour de l'Île, plateau perso, jeu du jour, soirées jeux, succès, salons interdits, logs et statistiques.
+- **Bot & IA** regroupe la langue, le fuseau, la personnalité du tonton et chacun de ses comportements.
+- Les outils et l'aide (profil, emojis, liens, tutoriel, guide, support) restent toujours actifs.
 - Tout le site existe en français et en anglais.
 
 ➡️ **[Ajouter Brabus / voir le site]**
@@ -334,11 +332,12 @@ Un **jeu de plateau original** joué dans le navigateur, de 1 à 6 joueurs. On l
 | Tu veux… | Prends |
 | --- | --- |
 | Modérer ton serveur | 🖤 **Mika** |
-| Une économie avec pièces, banque et boutique | 🖤 **Mika** |
-| Des niveaux, du prestige et des saisons | 🖤 **Mika** |
+| Une économie avec pièces, banque, boutique et échanges | 🖤 **Mika** |
+| Des niveaux et du prestige | 🖤 **Mika** |
 | Des tickets, des giveaways et des sondages | 🖤 **Mika** |
 | Des jeux de groupe et des soirées jeux | 🌴 **Brabus** |
 | Des jeux de plateau et de dessin dans le navigateur | 🌴 **Brabus** |
+| Des records, des succès et une ligue du mois | 🌴 **Brabus** |
 | Des clashs, de l'humour et du shatta | 🌴 **Brabus** |
 | **Un serveur complet** | 🖤🌴 **Les deux !** |
 
@@ -347,10 +346,10 @@ Un **jeu de plateau original** joué dans le navigateur, de 1 à 6 joueurs. On l
 ## Vie privée et sécurité
 
 - La connexion au site passe par **Discord** et ne demande que ton identité et la liste de tes serveurs. Ton mot de passe n'est jamais vu.
-- Seuls les **administrateurs** d'un serveur peuvent changer ses réglages, et Discord le revérifie à chaque action.
-- Chez Mika, chaque membre peut **exporter** ou **supprimer** ses données du serveur (**/mesdonnees** et **/oubliermoi**).
+- Seuls les **administrateurs** d'un serveur peuvent changer ses réglages, et chaque changement est revérifié.
+- Chez les deux bots, chacun peut **recevoir une copie** de ses données (**/mesdonnees**) ou **tout effacer** (**/oubliermoi**).
+- Pas de publicité et pas de vente de données.
 - Brabus ne demande jamais la permission administrateur.
-- Le formulaire de support de Brabus ne garde pas ton adresse IP.
 - Pages de confidentialité et conditions d'utilisation disponibles sur chaque site.
 
 ---
@@ -366,14 +365,17 @@ Oui. Chaque serveur peut choisir le français ou l'anglais, et les deux sites ex
 **L'économie de Mika ne marche pas ?**
 Elle est désactivée au départ. Un admin l'active dans **/config** › Économie (pareil pour les niveaux).
 
-**Brabus ne répond plus ?**
-Il est peut-être en mode silence ou dans un salon interdit. Un modérateur peut vérifier avec **/silence** et **/salons**. Sinon, regarde la page **Statut** de son site.
+**Comment avoir un titre ou une couleur de carte chez Mika ?**
+Ils ne sont pas en vente : ils se gagnent avec les succès et pendant les événements du serveur.
 
-**Le code est-il disponible ?**
-Non, les deux bots sont publics mais leur code est privé.
+**Brabus ne répond plus ?**
+Il est peut-être en mode silence ou dans un salon interdit. Un membre du staff peut vérifier avec **/silence off** et dans **/config**.
+
+**Les bots sont-ils open source ?**
+Non, les deux bots sont publics mais pas open source.
 
 **J'ai trouvé un bug ou j'ai une idée.**
-Viens sur le [serveur de support] ou utilise le formulaire du site de Brabus.
+Viens sur le [serveur de support] ou utilise le formulaire du site.
 
 ---
 
@@ -391,7 +393,7 @@ Viens sur le [serveur de support] ou utilise le formulaire du site de Brabus.
 Un bug, une idée, une question ? Rejoins le **[serveur de support]**. Il est commun aux deux bots et tu y trouveras :
 
 - l'aide du staff, en français et en anglais ;
-- le **statut en direct** de Mika et de Brabus (arrêts et retours) ;
+- le **statut en direct** de Mika et de Brabus ;
 - le **journal des nouveautés** de chaque bot ;
 - un endroit pour proposer tes idées.
 
@@ -403,20 +405,19 @@ Un bug, une idée, une question ? Rejoins le **[serveur de support]**. Il est co
 
 | | |
 | --- | --- |
-| **Créateur et développeur** | [MrMisteur](https://github.com/MrMisteur) |
+| **Créateur** | [MrMisteur](https://github.com/MrMisteur) |
 | **Idée, personnalités et univers** | MrMisteur, Manolo et Mavox |
 | **Identité visuelle de Brabus** | MrMisteur, Manolo et Mavox |
 
-### 🛠️ Outils et services utilisés
+### 🌐 Services utilisés
 
-| Outil | À quoi il sert |
+| Service | À quoi il sert |
 | --- | --- |
-| [discord.py](https://github.com/Rapptz/discord.py) | La bibliothèque qui relie les bots à Discord |
+| [Discord](https://discord.com/) | Là où vivent Mika et Brabus |
 | [Groq](https://groq.com/) | L'IA qui fait parler Mika et Brabus |
-| [Claude](https://claude.ai/) | L'IA qui a aidé à écrire le code |
-| [Open-Meteo](https://open-meteo.com/) | La météo de Mika, gratuite |
-| [DuckDuckGo](https://duckduckgo.com/) (via ddgs) | La recherche web de Mika |
-| [Deezer](https://developers.deezer.com/api) | Le shatta en direct de Brabus |
+| [Open-Meteo](https://open-meteo.com/) | La météo de Mika |
+| [DuckDuckGo](https://duckduckgo.com/) | La recherche web de Mika |
+| [Deezer](https://www.deezer.com/) | Le shatta en direct de Brabus |
 
 ### 💜 Merci
 
