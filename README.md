@@ -154,7 +154,6 @@ Mika est un bot tout-en-un : elle discute, modère, gère l'économie et les niv
 | 🕶️ Crime | Toutes les 120 minutes : gros gain ou grosse amende |
 | 🥷 Braquage | Gros butin si ça passe, amende si tu rates |
 | 🤝 Échanges | **/trade**, confirmés par les deux joueurs |
-| 💸 Dons | Taxe de 8 % |
 | 🎟️ Loterie | Tirage chaque dimanche à 20 h |
 
 ### Les niveaux en chiffres
