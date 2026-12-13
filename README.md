@@ -28,11 +28,14 @@
   - [Tour de l'Île](#tour-de-lîle)
   - [Commandes principales de Brabus](#commandes-principales-de-brabus)
   - [Le site de Brabus](#le-site-de-brabus)
+- [Une grande sœur et son petit frère](#une-grande-sœur-et-son-petit-frère)
 - [Lequel choisir ?](#lequel-choisir-)
 - [Vie privée et sécurité](#vie-privée-et-sécurité)
 - [Questions fréquentes](#questions-fréquentes)
 - [Liens](#liens)
 - [Support](#support)
+- [Textes courts prêts à coller](#textes-courts-prêts-à-coller)
+- [In English](#in-english)
 - [Crédits](#crédits)
 
 ---
@@ -58,7 +61,7 @@ Les deux bots se complètent : ils ne font pas la même chose, ils se reconnaiss
 
 1. **Ouvre le site** du bot que tu veux ([Mika] ou [Brabus]) et clique sur **Ajouter**.
 2. **Choisis ton serveur** et valide les permissions demandées.
-3. **Mika** poste un assistant de départ : tu choisis la **langue** et le **fuseau horaire** du serveur. Le tutoriel **/tuto** t'explique le reste.
+3. **Mika** poste un assistant de départ : tu choisis la **langue** et le **fuseau horaire** du serveur. Le guide **/guide** t'explique le reste, avec « Bien commencer » pas à pas.
 4. **Brabus** dit bonjour à son arrivée. Tape **/jeux** pour voir tout ce qu'il propose.
 5. **Connecte-toi sur le site** avec ton compte Discord pour tout régler depuis ton navigateur.
 6. Une question ? **/aide** sur Discord, ou le [serveur de support].
@@ -179,7 +182,7 @@ Mika est un bot tout-en-un : elle discute, modère, gère l'économie et les niv
 | 📈 Niveaux | **/profil**, **/album**, **/evenements**, **/communaute** |
 | 🔨 Modération | **/punition**, **/purge**, **/silence**, **/regles** |
 | 🧰 Gestion | **/config**, **/ticket**, **/sondage**, **/annonce**, **/commande**, **/creeserveur** |
-| ❓ Aide | **/aide**, **/tuto**, **/support**, **/brabus** |
+| ❓ Aide | **/aide**, **/guide**, **/support**, **/brabus** |
 
 ### Le site de Mika
 
@@ -310,7 +313,7 @@ Un **jeu de plateau original** joué dans le navigateur, de 1 à 6 joueurs. On l
 | 🌐 Navigateur | **/mes-liens**, **/regarder** |
 | 🎶 Musique | **/shatta** |
 | 🛠️ Staff | **/config**, **/envoyer**, **/silence**, **/logrecherche** |
-| ❓ Aide | **/aide**, **/guide**, **/tuto**, **/profil**, **/lien**, **/support**, **/mika** |
+| ❓ Aide | **/aide**, **/guide**, **/profil**, **/lien**, **/support**, **/mika** |
 
 ### Le site de Brabus
 
@@ -319,10 +322,25 @@ Un **jeu de plateau original** joué dans le navigateur, de 1 à 6 joueurs. On l
 - **Classement mondial** et formulaire **bug / suggestion**.
 - **Tableau de bord** de ton serveur : jeux activés, jeux du navigateur et règles de Tour de l'Île, plateau perso, jeu du jour, soirées jeux, succès, salons interdits, logs et statistiques.
 - **Bot & IA** regroupe la langue, le fuseau, la personnalité du tonton et chacun de ses comportements.
-- Les outils et l'aide (profil, emojis, liens, tutoriel, guide, support) restent toujours actifs.
+- Les outils et l'aide (profil, emojis, liens, guide, support) restent toujours actifs.
 - Tout le site existe en français et en anglais.
 
 ➡️ **[Ajouter Brabus / voir le site]**
+
+---
+
+## Une grande sœur et son petit frère
+
+Mika et Brabus forment une famille : ils ne font pas la même chose, ils se reconnaissent et ils sont faits pour vivre sur
+le même serveur. Mika s'occupe de l'organisation, de l'économie et de la sécurité ; Brabus s'occupe des parties et de
+l'ambiance.
+
+- **Ils se présentent l'un l'autre** : **/brabus** chez Mika, **/mika** chez Brabus.
+- **Ils se reconnaissent** quand ils sont sur le même serveur.
+- **Ils partagent un serveur de support**, avec l'aide du staff en français et en anglais, le statut en direct des deux
+  bots et leurs nouveautés.
+- **Ils se règlent de la même façon** : **/config** sur Discord, ou le tableau de bord de leur site avec connexion
+  Discord.
 
 ---
 
@@ -395,6 +413,53 @@ Un bug, une idée, une question ? Rejoins le **[serveur de support]**. Il est co
 - le **statut en direct** de Mika et de Brabus ;
 - le **journal des nouveautés** de chaque bot ;
 - un endroit pour proposer tes idées.
+
+---
+
+## Textes courts prêts à coller
+
+Des versions courtes pour un salon d'annonce, une fiche de serveur ou la page d'accueil d'un site.
+
+**Mika, en une phrase**
+
+> Mika, c'est la grande sœur de ton serveur : elle discute, modère, gère l'économie et les niveaux, et anime ta
+> communauté, le tout réglable depuis /config ou son site. Sois sage, petit chat.
+
+**Brabus, en une phrase**
+
+> Brabus, c'est le tonton antillais qui fait jouer ton serveur : une trentaine de jeux sur Discord et dans le
+> navigateur, des tournois, des records et des soirées jeux, avec son accent en prime. Range ta case, ti moun.
+
+**Les deux ensemble**
+
+> Mika gère ton serveur, Brabus l'anime. Deux bots Discord en français et en anglais, faits pour vivre ensemble :
+> l'économie, les niveaux et la modération chez la grande sœur, les jeux et l'ambiance chez le tonton. Un serveur de
+> support commun, deux sites, zéro prise de tête.
+
+---
+
+## In English
+
+**Mika runs your server. Brabus livens it up.** Two public Discord bots, in English and French, made by MrMisteur: a big
+sister who takes care of everything, and a Caribbean uncle who gets everyone playing. Each has its own website and
+dashboard, and they're built to share a server.
+
+| | 🖤 **Mika** | 🌴 **Brabus** |
+| --- | --- | --- |
+| **Personality** | Teasing e-girl, talks like a friend | Loud, lovable Caribbean uncle |
+| **Role** | Run and grow the server | Make people laugh and play |
+| **Core** | Economy, levels, moderation, tickets | Around thirty games, records, game nights |
+| **Motto** | *Be good, kitten.* | *Range ta case, ti moun.* (Tidy your room, kid.) |
+
+- **Mika** is your server's big sister: she chats, moderates, runs the economy and levels, and brings your community to
+  life, all set up from /config or her website.
+- **Brabus** is the Caribbean uncle who gets your server playing: around thirty games on Discord and in the browser,
+  tournaments, records and game nights, with his accent thrown in. No money and no levels with him: just wins.
+- **Together**: one shared support server, two websites, zero hassle. They introduce each other (**/brabus** on Mika,
+  **/mika** on Brabus) and are set up the same way, with **/config** or their website's dashboard.
+
+Command names keep their French spelling everywhere. Their descriptions appear in English for anyone using Discord in
+English, and replies follow the server's language.
 
 ---
 
