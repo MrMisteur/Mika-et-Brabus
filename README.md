@@ -400,9 +400,9 @@ Viens sur le [serveur de support](https://discord.gg/eaU8dmpBBd) ou utilise le f
 
 | | Lien |
 | --- | --- |
-| 🖤 Site de Mika | |
-| 🌴 Site de Brabus |  |
-| 💬 Serveur de support |  |
+| 🖤 Site de Mika | https://mika-bot.freesrv.com/ |
+| 🌴 Site de Brabus | https://brabus-bot.freesrv.com/ |
+| 💬 Serveur de support | https://discord.gg/eaU8dmpBBd |
 | 👤 Créateur | [MrMisteur sur GitHub](https://github.com/MrMisteur) |
 
 ## Support
