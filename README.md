@@ -6,7 +6,9 @@
 
 *Mika gère ton serveur. Brabus l'anime.*
 
-[💬 Serveur de support] · [🖤 Site de Mika] · [🌴 Site de Brabus]
+[💬 Serveur de support](https://discord.gg/eaU8dmpBBd) · [🖤 Site de Mika](https://mika-bot.freesrv.com/) · [🌴 Site de Brabus](https://brabus-bot.freesrv.com/)
+
+[➕ Ajouter Mika](https://mika-bot.freesrv.com/invite) · [➕ Ajouter Brabus](https://brabus-bot.freesrv.com/invite)
 
 </div>
 
@@ -57,12 +59,12 @@ Les deux bots se complètent : ils ne font pas la même chose, ils se reconnaiss
 
 ## Pour bien commencer
 
-1. **Ouvre le site** du bot que tu veux ([Mika] ou [Brabus]) et clique sur **Ajouter**.
+1. **Ouvre le site** du bot que tu veux ([Mika](https://mika-bot.freesrv.com/) ou [Brabus](https://brabus-bot.freesrv.com/)) et clique sur **Ajouter**.
 2. **Choisis ton serveur** et valide les permissions demandées.
 3. **Mika** poste un assistant de départ : tu choisis la **langue** et le **fuseau horaire** du serveur. Le guide **/guide** t'explique le reste, avec « Bien commencer » pas à pas.
 4. **Brabus** dit bonjour à son arrivée. Tape **/jeux** pour voir tout ce qu'il propose.
 5. **Connecte-toi sur le site** avec ton compte Discord pour tout régler depuis ton navigateur.
-6. Une question ? **/aide** sur Discord, ou le [serveur de support].
+6. Une question ? **/aide** sur Discord, ou le [serveur de support](https://discord.gg/eaU8dmpBBd).
 
 > 💡 Chez Mika, l'**économie** et les **niveaux** sont désactivés au départ. Un admin les active en un clic dans **/config**.
 
@@ -195,7 +197,7 @@ Commandes, guide, FAQ, nouveautés, conditions d'utilisation et confidentialité
 
 Les salons et les rôles se choisissent partout de la même façon : une liste simple, et des étiquettes à retirer d'un clic. Chaque changement fait sur le site est vérifié par le bot et noté dans les logs du serveur.
 
-➡️ **[Ajouter Mika / voir le site]**
+➡️ **[Ajouter Mika](https://mika-bot.freesrv.com/invite)** · **[Voir le site](https://mika-bot.freesrv.com/)**
 
 ---
 
@@ -323,7 +325,7 @@ Un **jeu de plateau original** joué dans le navigateur, de 1 à 6 joueurs. On l
 - Les outils et l'aide (profil, emojis, liens, guide, support) restent toujours actifs.
 - Tout le site existe en français et en anglais.
 
-➡️ **[Ajouter Brabus / voir le site]**
+➡️ **[Ajouter Brabus](https://brabus-bot.freesrv.com/invite)** · **[Voir le site](https://brabus-bot.freesrv.com/)**
 
 ---
 
@@ -390,7 +392,7 @@ Il est peut-être en mode silence ou dans un salon interdit. Un membre du staff 
 Non, les deux bots sont publics mais pas open source.
 
 **J'ai trouvé un bug ou j'ai une idée.**
-Viens sur le [serveur de support] ou utilise le formulaire du site.
+Viens sur le [serveur de support](https://discord.gg/eaU8dmpBBd) ou utilise le formulaire du site.
 
 ---
 
@@ -405,7 +407,7 @@ Viens sur le [serveur de support] ou utilise le formulaire du site.
 
 ## Support
 
-Un bug, une idée, une question ? Rejoins le **[serveur de support]**. Il est commun aux deux bots et tu y trouveras :
+Un bug, une idée, une question ? Rejoins le **[serveur de support](https://discord.gg/eaU8dmpBBd)**. Il est commun aux deux bots et tu y trouveras :
 
 - l'aide du staff, en français et en anglais ;
 - le **statut en direct** de Mika et de Brabus ;
