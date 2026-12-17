@@ -82,7 +82,7 @@ Mika est un bot tout-en-un : elle discute, modère, gère l'économie et les niv
 - Répond quand on la mentionne, qu'on répond à ses messages ou qu'on écrit son prénom.
 - Garde la mémoire de chaque salon (**/reset** pour l'effacer).
 - Rebonds spontanés et réactions emoji, chaque comportement s'active ou se coupe un par un.
-- **4 personnalités** au choix, par serveur ou par salon : dominatrice, douce, sarcastique ou neutre.
+- **3 personnalités** au choix, par serveur ou par salon : douce, sarcastique ou neutre.
 - Recherche sur le web, météo, dilemmes, défi du jour.
 
 #### 💋 Social
