@@ -31,6 +31,7 @@
   - [Commandes principales de Brabus](#commandes-principales-de-brabus)
   - [Le site de Brabus](#le-site-de-brabus)
 - [Une grande sœur et son petit frère](#une-grande-sœur-et-son-petit-frère)
+- [Voter pour les bots](#voter-pour-les-bots)
 - [Lequel choisir ?](#lequel-choisir-)
 - [Vie privée et sécurité](#vie-privée-et-sécurité)
 - [Questions fréquentes](#questions-fréquentes)
@@ -158,6 +159,7 @@ Mika est un bot tout-en-un : elle discute, modère, gère l'économie et les niv
 | 🥷 Braquage | Gros butin si ça passe, amende si tu rates |
 | 🤝 Échanges | **/trade**, confirmés par les deux joueurs |
 | 🎟️ Loterie | Tirage chaque dimanche à 20 h |
+| 🗳️ Vote | 100 pièces par vote, un coffre tous les 7 votes |
 
 ### Les niveaux en chiffres
 
@@ -178,7 +180,7 @@ Mika est un bot tout-en-un : elle discute, modère, gère l'économie et les niv
 | 💬 IA | **/ask**, **/recherche**, **/roast**, **/blague**, **/boule8**, **/choisir**, **/meteo**, **/defi** |
 | 💋 Social | **/action**, **/mariage**, **/anniversaire**, **/clan**, **/merci**, **/question**, **/compteur**, **/rappel** |
 | 🎮 Jeux | **/jeux**, **/pfc**, **/quiz**, **/kahoot**, **/blackjack**, **/poker**, **/slots**, **/roulette**, **/course**, **/stat** |
-| 🪙 Économie | **/solde**, **/daily**, **/travail**, **/crime**, **/braquer**, **/casse**, **/banque**, **/metier**, **/boutique**, **/trade**, **/inventaire**, **/loterie** |
+| 🪙 Économie | **/solde**, **/daily**, **/travail**, **/crime**, **/braquer**, **/casse**, **/banque**, **/metier**, **/boutique**, **/trade**, **/inventaire**, **/loterie**, **/vote** |
 | 📈 Niveaux | **/profil**, **/album**, **/evenements**, **/communaute** |
 | 🔨 Modération | **/punition**, **/purge**, **/silence**, **/regles** |
 | 🧰 Gestion | **/config**, **/ticket**, **/sondage**, **/annonce**, **/commande**, **/creeserveur** |
@@ -308,7 +310,7 @@ Un **jeu de plateau original** joué dans le navigateur, de 1 à 6 joueurs. On l
 | 💬 IA | **/ask**, **/resume**, **/traduis**, **/conseil**, **/roast_image** |
 | 🎭 Pour rire | **/clash**, **/clash-classement**, **/coup_de_ceinture**, **/adoption**, **/famille**, **/profil-tonton**, **/humeur** |
 | 🎲 Jeux | **/jeux**, **/regle**, **/tour-ile**, **/dessin**, **/cadavre-exquis**, **/petit-bac-live**, **/quiz-buzzer**, **/agents-secrets**, **/mafia**, **/evasion**, **/tournoi**… |
-| 🏆 Classements | **/classement**, **/ligue**, **/records**, **/stats-joueur**, **/succes**, **/titre** |
+| 🏆 Classements | **/classement**, **/ligue**, **/records**, **/stats-joueur**, **/succes**, **/titre**, **/vote** |
 | 🎉 Animation | **/jeu-du-jour**, **/mot-du-jour**, **/course-yoles**, **/soiree** |
 | 🌐 Navigateur | **/mes-liens**, **/regarder** |
 | 🎶 Musique | **/shatta** |
@@ -341,6 +343,23 @@ l'ambiance.
   bots et leurs nouveautés.
 - **Ils se règlent de la même façon** : **/config** sur Discord, ou le tableau de bord de leur site avec connexion
   Discord.
+
+---
+
+## Voter pour les bots
+
+Un vote sur Top.gg aide d'autres serveurs à découvrir Mika et Brabus. Tape **/vote** chez le bot de ton choix : tu peux voter toutes les 12 heures, et chaque bot te remercie à sa façon.
+
+| | 🖤 **Mika** | 🌴 **Brabus** |
+| --- | --- | --- |
+| **À chaque vote** | 100 pièces (réglable par les admins) | Le badge « Soutien du tonton » sur **/profil-tonton** pendant 12 heures |
+| **Tous les 7 votes** | Un coffre mystère | Un mot spécial du tonton |
+| **À 10, 50 et 100 votes** | Un succès, avec un titre ou une couleur de carte | Un succès, avec un titre |
+| **Bon à savoir** | Appuie sur « Récupérer mon bonus » sur un serveur où l'économie est active | Aucune victoire offerte : les classements restent justes |
+
+Voter pour un bot ne rapporte rien chez l'autre, et aucune commande n'est réservée à ceux qui votent.
+
+➡️ **[Voter pour Mika](https://top.gg/bot/1489330184782872586/vote)** · **[Voter pour Brabus](https://top.gg/bot/1558173045431083178/vote)**
 
 ---
 
