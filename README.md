@@ -122,7 +122,7 @@ Mika est un bot tout-en-un : elle discute, modère, gère l'économie et les niv
 - Anti-farm : plafonds par jour, rien en salon AFK ou micro coupé, au moins 2 personnes en vocal.
 - Prestige : une étoile, un titre exclusif et un bonus d'XP définitif.
 - Rôles et récompenses offerts à certains niveaux.
-- Cartes de niveau et de profil en image, personnalisées avec tes cosmétiques.
+- Cartes de niveau en image, personnalisées avec tes cosmétiques, et une fiche de profil avec ta description.
 
 #### 🎉 Événements
 - Événements planifiés et calendrier du serveur (événements, giveaways, loterie, anniversaires).
@@ -185,7 +185,7 @@ Mika est un bot tout-en-un : elle discute, modère, gère l'économie et les niv
 | 📈 Niveaux et profil | **/profil**, **/album**, **/avatar**, **/userinfo** |
 | 🎉 Vie du serveur | **/evenements**, **/calendrier**, **/communaute**, **/clan**, **/mariage**, **/anniversaire**, **/sondage**, **/question**, **/compteur**, **/merci** |
 | 🧰 Outils pratiques | **/rappel**, **/afk**, **/vocal**, **/emoji**, **/commande**, **/ticket**, **/regles** |
-| ❓ Aide et données | **/aide**, **/guide**, **/support**, **/lien**, **/brabus**, **/mesdonnees**, **/oubliermoi** |
+| ❓ Aide et données | **/aide**, **/guide**, **/support**, **/lien**, **/bot-info**, **/brabus**, **/mesdonnees**, **/oubliermoi** |
 | 🔨 Modération | **/punition**, **/unban**, **/staff**, **/purge**, **/silence**, **/logrecherche** |
 | 🛠️ Gérer le serveur | **/config**, **/creeserveur**, **/role**, **/supprimersalon**, **/annonce**, **/envoyer**, **/evenement** |
 
@@ -230,7 +230,7 @@ Brabus, c'est le **Tonton** aux couleurs de la Guadeloupe et de la Martinique : 
 - **Clash** de punchlines jugé par le public puis par Brabus, avec classement des clasheurs.
 - **Coup de ceinture** 100 % théâtral : la cible esquive, un témoin peut s'interposer, et l'arme monte si on insiste.
 - **Adoption** et **arbre de famille**.
-- **Profil du Tonton** : tes victoires, ton rang dans chaque jeu, tes clashs et ta famille.
+- **Profil du Tonton** : ta description, tes victoires, ton rang dans chaque jeu, tes clashs et ta famille.
 
 #### 🏆 Gloire et records
 - Victoires comptées **par serveur et par jeu**, podiums 🥇🥈🥉.
@@ -316,7 +316,7 @@ Un **jeu de plateau original** joué dans le navigateur, de 1 à 6 joueurs. On l
 | 🎉 Catalogue et soirées | **/jeux**, **/regle**, **/soiree** |
 | 🏆 Profil et classements | **/profil-tonton**, **/stats-joueur**, **/classement**, **/ligue**, **/records**, **/clash-classement**, **/succes**, **/titre** |
 | 🌴 Le tonton | **/ask**, **/conseil**, **/resume**, **/traduis**, **/roast_image**, **/humeur**, **/coup_de_ceinture**, **/adoption**, **/famille**, **/shatta** |
-| ❓ Aide et données | **/aide**, **/guide**, **/support**, **/lien**, **/mika**, **/emoji**, **/vote**, **/mesdonnees**, **/oubliermoi** |
+| ❓ Aide et données | **/aide**, **/guide**, **/support**, **/lien**, **/bot-info**, **/mika**, **/emoji**, **/vote**, **/mesdonnees**, **/oubliermoi** |
 | 🛠️ Administration | **/config**, **/silence**, **/envoyer**, **/logrecherche** |
 
 ### Le site de Brabus
